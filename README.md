@@ -28,7 +28,19 @@ python3 macos/scripts/make-strings.py      # UI strings
 open macos/Skykeep.xcodeproj
 ```
 
-In Xcode, choose your own team under *Signing & Capabilities* (a free Apple ID works), then build and run. `macos/scripts/install.sh` does a Release build and copies it to `/Applications`.
+The project has no signing team set, so Xcode needs one of these under *Signing & Capabilities* before it builds:
+
+- **Your own team** (a free Apple ID works): pick it in *Team*.
+- **No Apple account:** set *Signing Certificate* to **Sign to Run Locally**. The app is then signed only for your Mac, and macOS may ask for your login password when Skykeep first stores your session in the Keychain.
+
+From the command line, the same local signing:
+
+```bash
+xcodebuild -project macos/Skykeep.xcodeproj -scheme Skykeep -configuration Release \
+  CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM= build
+```
+
+The app lands in `macos/Build/Products/Release/Skykeep.app`. With a team set, `macos/scripts/install.sh` does a Release build and copies it to `/Applications`.
 
 The code and the comments in `macos/` are partly in Hungarian for now.
 
