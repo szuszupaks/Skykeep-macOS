@@ -1,0 +1,163 @@
+signin.title	Csatlakozás az iCloudhoz
+signin.lede	Az iCloudod, ezen a számítógépen.
+signin.appleAccount	Apple-fiók
+signin.appleAccountPlaceholder	Apple-fiók e-mail-címe
+signin.password	Jelszó
+signin.signIn	Bejelentkezés
+signin.signingIn	Bejelentkezés…
+signin.notNow	Most nem
+signin.tryAgainIn	Próbáld újra {wait} mp múlva
+signin.passwordAssurance	A jelszavad sosem hagyja el ezt a számítógépet.
+signin.independence	A Skykeep független program, nem az Apple készítette.
+signin.privacySummary	Hogyan védi a Skykeep a magánszférádat
+signin.accountOrPasswordIncorrect	Hibás az Apple-fiók vagy a jelszó. Ellenőrizd mindkettőt, és próbáld újra.
+signin.privacyDetail1Title	Alapból privát.
+signin.privacyDetail1Text	A jelszavad sosem hagyja el ezt a számítógépet. A Skykeep elküldés nélkül bizonyítja, hogy ismered, a munkamenetet pedig a rendszer kulcstartójában őrzi. Nincs Skykeep-fiók és nincs analitika: az iCloudod csak e számítógép és az Apple között mozog.
+signin.privacyDetail2Title	A teljes Apple-fiók-jelszavad.
+signin.privacyDetail2Text	Egy alkalmazásspecifikus jelszó más appok számára csak a levelezést, a kontaktokat és a naptárakat nyitja meg. A Jegyzetek, az Emlékeztetők, a Drive és a Fotók teljes bejelentkezéssel és kétlépcsős kóddal nyílnak meg, ugyanúgy, mint az icloud.com-on.
+signin.privacyDetail3Title	Személyes Apple-fiókok.
+signin.privacyDetail3Text	Iskolai vagy munkahelyi felügyelt Apple-fiókokat még nem támogat.
+signin.privacyDetail4Title	Az iCloudod, itt helyben.
+signin.privacyDetail4TextBefore	A naptárad, emlékeztetőid, jegyzeteid, kontaktjaid és a Drive ezen a számítógépen vannak itt:
+signin.privacyDetail4TextAfter	, így minden azonnal megnyílik és offline is működik.
+signin.privacyDetail5Title	Az Apple lepecsételte.
+signin.privacyDetail5Text	Az Egészség, az Üzenetek, a Kulcskarika és a többi végpontok közötti titkosítású adatod védve marad az Apple-eszközeiden, ahogyan az Apple megtervezte.
+signin.privacyDetail6Title	Független.
+signin.privacyDetail6Text	Független fejlesztő készítette, nem áll kapcsolatban az Apple-lel. Az icloud.com webes szolgáltatásait használja, amelyeket az Apple bármikor megváltoztathat.
+codeEntry.title	Kétlépcsős azonosítás
+codeEntry.enterCode	Add meg a kódot
+codeEntry.securityKeyTitle	Ez a fiók biztonsági kulcsot használ
+codeEntry.securityKeyLede	Az Apple-fiókod biztonsági kulccsal jelentkezik be. A Skykeep ezt még nem támogatja, így ezzel a fiókkal nem tudja befejezni a bejelentkezést.
+codeEntry.useDifferentAccount	Másik Apple-fiók használata
+codeEntry.ledeLapse	Az Apple kódot kér, mielőtt újra megbízna ebben a számítógépben.
+codeEntry.ledeCalling	Az Apple felhív egy kóddal ezen a számon: {number}.
+codeEntry.ledeTexted	Az Apple SMS-ben kódot küldött ide: {number}.
+codeEntry.ledeDevices	Az Apple kódot küldött az eszközeidre.
+codeEntry.ledeNowhere	Az Apple nem tud hova kódot küldeni ehhez a fiókhoz.
+codeEntry.ledeOnlyCalls	Egyik eszköz sem érhető el, de az Apple fel tud hívni egy kóddal.
+codeEntry.ledeCanText	Egyik eszköz sem érhető el, de SMS-ben kérhetsz kódot.
+codeEntry.sendCode	Kód küldése
+codeEntry.checking	Ellenőrzés…
+codeEntry.didntGetCode	Nem kaptál kódot?
+codeEntry.tooManyCodes	Az Apple korlátozza az új kódokat. Várj néhány percet, mielőtt újat kérsz.
+codeEntry.nowhereHelp	Ehhez a fiókhoz nincs eszköz vagy telefonszám, ahova kódot lehetne küldeni. Használj egy eszközt, amelyen még be vagy jelentkezve, vagy adj meg egy telefonszámot itt: <strong>account.apple.com</strong>.
+codeEntry.allowHelp	A kód akkor jelenik meg, amikor az iPhone-on az <strong>Engedélyezés</strong> gombra koppintasz.
+codeEntry.sendToDevicesAgain	Küldés újra az eszközeimre
+codeEntry.sentAgainNotice	Újraküldve. Nézd meg az eszközeidet.
+codeEntry.callNumber	Hívás: {number}
+codeEntry.textNumber	SMS ide: {number}
+codeEntry.offlineTip	Nem jelent meg semmi? Az iPhone-on kapcsold be a <strong>Repülőgép módot</strong>, majd nyisd meg a Beállítások → a neved → Bejelentkezés és biztonság menüt. Az iOS csak offline állapotban kínál ott kódot.
+codeEntry.staySignedInAssurance	Ezen a számítógépen bejelentkezve maradsz.
+codeEntry.ledeOneDevice	Az Apple kódot küldött az egyik eszközödre.
+codeEntry.ledeManyDevices	Az Apple kódot küldött {devices} eszközödre.
+codeEntry.codeAria	Hatjegyű ellenőrzőkód
+codeEntry.digitAria	{n}. számjegy
+launcher.hint	A többi eszközödön tett változások másodperceken belül megérkeznek.
+launcher.syncNow	Szinkronizálás most
+launcher.appsAria	Az appjaid
+launcher.notesCount	{count} jegyzet
+launcher.notesCountOne	1 jegyzet
+launcher.remindersDue	{count} esedékes ma
+launcher.remindersDueOne	1 esedékes ma
+launcher.nothingDueToday	Ma nincs esedékes
+launcher.eventsToday	{count} esemény ma
+launcher.eventsTodayOne	1 esemény ma
+launcher.nothingToday	Ma nincs semmi
+launcher.contactsCount	{count} kontakt
+launcher.contactsCountOne	1 kontakt
+launcher.photosCount	{count} fotó
+launcher.photosCountOne	1 fotó
+launcher.driveAvailable	{size} szabad
+launcher.busyRetrying	Az iCloud foglalt, újrapróbálás
+launcher.offlineRetrying	Offline, újrapróbálás
+launcher.didntUpdate	Nem frissült
+launcher.syncsWhenApproved	{when}. Jóváhagyás után szinkronizál
+launcher.preparing	Az Apple még előkészíti
+launcher.appsGridAria	Appok
+library.firstSyncHint	Itt az iCloudod. Módosíts egy emlékeztetőt vagy jegyzetet az iPhone-odon, és nézd, ahogy másodperceken belül itt is megváltozik.
+library.agreeTermsTitle	Fogadd el az új iCloud-feltételeket
+library.agreeTermsDesc	Az Apple frissítette az iCloud Általános Szerződési Feltételeit. Ha elfogadod őket, az iCloudod itt megnyílik.
+library.finishSetupTitle	Fejezd be az iCloud beállítását
+library.finishSetupDesc	Az Apple-nek még egy lépés kell az Apple-fiókodon, mielőtt az iCloudod itt megnyílik.
+library.signinBrowserAction	Jelentkezz be a böngészőben az <b>icloud.com</b> oldalon, és kövesd az utasításokat. Ezután kattints az Újra gombra.
+library.checkingWithApple	Egyeztetés az Apple-lel…
+library.tryAgain	Újra
+library.webAccessOffTitle	Az iCloud-adataid el vannak zárva a webtől
+library.webAccessOffDesc1	Az Apple-fiókod Fokozott adatvédelmet használ, és az „iCloud-adatok elérése a weben” ki van kapcsolva, ezért az Apple semmilyen, az eszközeiden kívüli appnak – a Skykeepnek sem – engedi olvasni az iCloudodat.
+library.webAccessOffDesc2	A Skykeep használatához kapcsold be: az iPhone-on nyisd meg a <b>Beállításokat</b>, koppints a nevedre, majd az <b>iCloud</b> menüre, és kapcsold be az <b>iCloud-adatok elérése a weben</b> lehetőséget. Ezután jelentkezz be újra a Skykeepbe.
+library.emptyServices	Az Apple még nem kínálta fel ennek a fióknak az Emlékeztetőket, a Jegyzeteket, az iCloud Drive-ot, a Naptárt vagy a Kontaktokat.
+library.signinBrowserActionTerms	Jelentkezz be a böngészőben az <b>icloud.com</b> oldalon, kövesd az utasításokat, majd fogadd el a feltételeket. Ezután kattints az Újra gombra.
+unsent.copyText	Szöveg másolása
+unsent.tryAgain	Újra
+unsent.discard	Elvetés
+unsent.andMore	 (és még {count})
+unsent.didntTake	Az iCloud nem fogadta el: {what} – {reason}
+outbox.notes.save	egy jegyzet módosítása
+outbox.notes.create	egy új jegyzet
+outbox.notes.move	egy jegyzet áthelyezése
+outbox.notes.delete	egy jegyzet törlése
+outbox.notes.pin	egy jegyzet kitűzése
+outbox.reminders.create	egy új emlékeztető
+outbox.reminders.edit	egy emlékeztető módosítása
+outbox.reminders.delete	egy emlékeztető törlése
+outbox.reminders.done	egy kipipálás
+outbox.reminders.advance	egy kipipálás
+outbox.contacts.save	egy kontakt módosítása
+outbox.contacts.delete	egy kontakt törlése
+outbox.contacts.merge	ismétlődő kártyák egyesítése
+outbox.contacts.address	egy kontakt címének módosítása
+outbox.calendar.save	egy esemény módosítása
+outbox.calendar.delete	egy esemény törlése
+outbox.photos.favorite	a Kedvencek módosítása
+outbox.photos.hidden	a Rejtett album módosítása
+outbox.photos.deleted	egy törlés vagy visszaállítás
+outbox.photos.expunged	egy végleges törlés
+updates.available	Elérhető: {name}
+updates.ready	{name} telepítésre kész
+updates.downloading	{name} letöltése
+updates.afterTyping	{name} akkor települ, amikor befejezed a gépelést, utána a Skykeep újraindul
+updates.afterSync	{name} akkor települ, amikor a változásaid felértek az iCloudba, utána a Skykeep újraindul
+updates.installing	{name} telepítése. A Skykeep mindjárt újraindul
+updates.failed	A frissítést nem sikerült telepíteni. A jelenlegi verziód változatlan.
+updates.whatsNew	Újdonságok
+updates.updateRestart	Frissítés és újraindítás
+updates.tryAgain	Újra
+arrival.eventsAlready	Ezek az események már szerepelnek a naptáradban
+arrival.nothingToAdd	Ebből a fájlból semmi sem adható hozzá
+arrival.addOneTo	„{title}” hozzáadása ide:
+arrival.addManyTo	{count} esemény hozzáadása ide:
+arrival.addingOf	Hozzáadás: {done} / {total}…
+arrival.addEvent	Esemény hozzáadása
+arrival.addEvents	{count} esemény hozzáadása
+arrival.contactAlready	{name} már szerepel a Kontaktokban
+arrival.everyoneAlready	A fájlban szereplő mindenki szerepel már a Kontaktokban
+arrival.addContactNamed	{name} hozzáadása a kontaktokhoz
+arrival.addContactsCount	{count} kontakt hozzáadása
+arrival.adding	Hozzáadás…
+arrival.addContact	Kontakt hozzáadása
+arrival.addContacts	{count} kontakt hozzáadása
+arrival.allDay	{day}, egész nap
+arrival.cancel	Mégse
+quick.notes	Jegyzetek
+quick.newNote	Új jegyzet
+quick.newReminder	Új emlékeztető
+quick.noLists	Még nincs lista. Előbb hozz létre egyet az Emlékeztetőkben.
+quick.saving	Mentés…
+quick.signInFirst	Előbb jelentkezz be a Skykeepbe.
+quick.enterToAdd	Enter a hozzáadáshoz
+quick.openSkykeep	A Skykeep megnyitása
+approval.yourICloud	az iCloudodat
+approval.notes	a Jegyzeteket
+approval.reminders	az Emlékeztetőket
+approval.drive	az iCloud Drive-ot
+approval.photos	a Fotókat
+approval.notSent	Az Apple nem érte el az eszközeidet. Ellenőrizd, hogy az iPhone-od, iPaded vagy Maced be van-e kapcsolva és csatlakozik-e, majd próbáld újra.
+approval.waiting	Várakozás az iPhone-odra, iPadedre vagy Macedre…
+approval.title	Hagyd jóvá az iPhone-odon, iPadeden vagy Maceden
+approval.body	A Fokozott adatvédelem be van kapcsolva, ezért a Skykeep akkor szinkronizálja {services}, amikor az egyik eszközödön jóváhagyod.
+approval.syncNow	Szinkronizálás most
+approval.approveToSync	Hagyd jóvá az iPhone-odon, iPadeden vagy Maceden, hogy szinkronizálja {services}.
+approval.cardBody	A Fokozott adatvédelem be van kapcsolva, ezért a Skykeep akkor szinkronizálja {services}, amikor az iPhone-odon, iPadeden vagy Maceden jóváhagyod. Az itteni másolatod közben is elérhető marad.
+licences.title	Nyílt forráskódú licencek
+licences.done	Kész
+licences.intro	A Skykeep szabad szoftver a GPL-3.0 alatt. Az alábbiak munkájára épül, mindegyik a saját licence alatt.

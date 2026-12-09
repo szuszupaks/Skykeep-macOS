@@ -1,0 +1,6 @@
+# A build-engine.sh kimenete, mindig a forrásból újragenerálva
+Engine/
+Build/
+Skykeep.xcodeproj/project.xcworkspace/
+Skykeep.xcodeproj/xcuserdata/
+.DS_Store

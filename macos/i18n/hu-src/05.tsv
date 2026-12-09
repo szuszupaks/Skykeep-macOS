@@ -1,0 +1,308 @@
+photos.title	Cím
+photos.views.library	Fotótár
+photos.views.favorites	Kedvencek
+photos.views.recents	Legutóbbiak
+photos.views.videos	Videók
+photos.views.portrait	Portré
+photos.views.panoramas	Panorámák
+photos.views.screenshots	Képernyőképek
+photos.views.rated	Értékelt
+photos.views.hidden	Rejtett
+photos.views.recentlyDeleted	Nemrég törölt
+photos.levels.years	Évek
+photos.levels.months	Hónapok
+photos.levels.all	Összes fotó
+photos.photoOne	{count} fotó
+photos.photoMany	{count} fotó
+photos.videoOne	{count} videó
+photos.videoMany	{count} videó
+photos.tallyBoth	{photos}, {videos}
+photos.selectedPhotoOne	{count} fotó kijelölve
+photos.selectedPhotoMany	{count} fotó kijelölve
+photos.selectedVideoOne	{count} videó kijelölve
+photos.selectedVideoMany	{count} videó kijelölve
+photos.selectedItemOne	{count} elem kijelölve
+photos.selectedItemMany	{count} elem kijelölve
+photos.receivingPhotoOne	{count} fotó érkezik
+photos.receivingPhotoMany	{count} fotó érkezik
+photos.receivingVideoOne	{count} videó érkezik
+photos.receivingVideoMany	{count} videó érkezik
+photos.receivingItemOne	{count} elem érkezik
+photos.receivingItemMany	{count} elem érkezik
+photos.resultOne	{count} találat
+photos.resultMany	{count} találat
+photos.sort	Rendezés
+photos.dateCaptured	Készítés dátuma
+photos.dateAdded	Hozzáadás dátuma
+photos.newestFirst	Legújabb elöl
+photos.oldestFirst	Legrégebbi elöl
+photos.bothLibraries	Mindkét fotótár
+photos.personalLibrary	Személyes fotótár
+photos.sharedLibrary	Megosztott fotótár
+photos.photo	Fotó
+photos.video	Videó
+photos.tileAria	{name}, {date}
+photos.tileBurst	{name}, {date}, {count} fotós sorozat
+photos.starOne	{count} csillag
+photos.starMany	{count} csillag
+photos.deleteOneTitle	Törlöd ezt a fotót?
+photos.deleteManyTitle	Törölsz {count} fotót?
+photos.deleteOneBody	Az összes eszközödön törlődik az iCloud-fotókból. 30 napig a Nemrég törölt albumban marad.
+photos.deleteManyBody	Az összes eszközödön törlődnek az iCloud-fotókból. 30 napig a Nemrég törölt albumban maradnak.
+photos.expungeOneTitle	Biztosan véglegesen törlöd ezt az elemet?
+photos.expungeManyTitle	Biztosan véglegesen törlöd ezt a(z) {count} elemet?
+photos.cannotUndo	Ez a művelet nem vonható vissza.
+photos.delete	Törlés
+photos.hideOneTitle	Elrejted ezt a fotót?
+photos.hideManyTitle	Elrejtesz {count} fotót?
+photos.hideOneBody	Eltűnik a fotótárból, és a Rejtett albumban található meg.
+photos.hideManyBody	Eltűnnek a fotótárból, és a Rejtett albumban találhatók meg.
+photos.hide	Elrejtés
+photos.deleteFolderTitle	Törlöd a(z) „{name}” mappát?
+photos.deleteAlbumTitle	Törlöd a(z) „{name}” albumot?
+photos.deleteFolderBody	Ez a mappában lévő összes albumot is törli. A bennük lévő fotók a fotótárban maradnak.
+photos.deleteAlbumBody	A benne lévő fotók a fotótárban maradnak.
+photos.removeOneTitle	Eltávolítod ezt a fotót az albumból?
+photos.removeManyTitle	Eltávolítasz {count} fotót az albumból?
+photos.removeOneBody	A fotótárban marad.
+photos.removeManyBody	A fotótárban maradnak.
+photos.remove	Eltávolítás
+photos.newAlbum	Új album
+photos.newFolder	Új mappa
+photos.downloadItems	{count} elem letöltése
+photos.moreDownloadOptions	További letöltési beállítások
+photos.startSlideshow	Diavetítés indítása
+photos.recoverItems	{count} elem visszaállítása
+photos.deleteItems	{count} elem törlése
+photos.favorite	Kedvenc
+photos.unfavorite	Eltávolítás a kedvencek közül
+photos.addToAlbum	Hozzáadás albumhoz
+photos.unhidePhotos	{count} fotó felfedése
+photos.hidePhotos	{count} fotó elrejtése
+photos.removePhotosFromAlbum	{count} fotó eltávolítása az albumból
+photos.deletePhotos	{count} fotó törlése
+photos.copy	Másolás
+photos.download	Letöltés
+photos.recover	Visszaállítás
+photos.unhidePhoto	Fotó felfedése
+photos.hidePhoto	Fotó elrejtése
+photos.removeFromAlbum	Eltávolítás az albumból
+photos.albumName	Album neve
+photos.untitledAlbum	Névtelen album
+photos.copyingPhoto	Fotó másolása
+photos.copiedFirst	Az első fotó másolva
+photos.copied	Másolva
+photos.addToICloud	Hozzáadás az iCloud-fotókhoz
+photos.photosAndVideos	Fotók és videók
+photos.hideName	{name} elrejtése
+photos.showName	{name} megjelenítése
+photos.renameFolder	Mappa átnevezése
+photos.deleteFolder	Mappa törlése
+photos.renameAlbum	Album átnevezése
+photos.deleteAlbum	Album törlése
+photos.albums	Albumok
+photos.sharedAlbums	Megosztott albumok
+photos.show	Megjelenítés
+photos.library	Fotótár
+photos.sharedAlbum	Megosztott album
+photos.newAlbumOrFolder	Új album vagy mappa
+photos.albumOne	1 album
+photos.albumMany	{count} album
+photos.itemOne	1 elem
+photos.itemMany	{count} elem
+photos.deleteAll	Összes törlése
+photos.showSquare	Négyzetes fotók
+photos.showWhole	Teljes fotók
+photos.squarePhotos	Négyzetes fotók
+photos.wholePhotos	Teljes fotók
+photos.goToMonthAria	Ugrás egy hónapra
+photos.goToMonth	Ugrás egy hónapra
+photos.searchPhotos	Keresés a fotókban
+photos.viewHidden	Rejtett fotók megtekintése
+photos.enterPasswordAlbum	Az album megtekintéséhez add meg az Apple-fiókod jelszavát.
+photos.hideThumbs	Bélyegképek elrejtése
+photos.showThumbs	Bélyegképek mutatása
+photos.zoom	Nagyítás
+photos.more	Továbbiak
+photos.exitFullScreen	Kilépés a teljes képernyőből
+photos.enterFullScreen	Teljes képernyő
+photos.playLive	Live Photo lejátszása
+photos.live	LIVE
+photos.burst	SOROZAT
+photos.done	Kész
+photos.addTitle	Cím hozzáadása
+photos.caption	Képaláírás
+photos.addCaption	Képaláírás hozzáadása
+photos.adjust	Módosítás
+photos.rating	Értékelés
+photos.place	Hely
+photos.openInMap	Megnyitás a térképen
+photos.keywords	Kulcsszavak
+photos.removeKeyword	{keyword} eltávolítása
+photos.addKeyword	Kulcsszó hozzáadása
+photos.enterPassword	Add meg az Apple-fiókod jelszavát.
+photos.password	Jelszó
+photos.windowsHello	Windows Hello használata
+photos.cancel	Mégse
+photos.checking	Ellenőrzés…
+photos.viewAlbum	Album megtekintése
+photos.adjustDateTime	Dátum és idő módosítása
+photos.original	Eredeti:
+photos.adjusted	Módosított:
+photos.save	Mentés
+photos.downloadOptions	Letöltési beállítások
+photos.highestQuality	Legnagyobb felbontás
+photos.highestQualityHint	Általában HEIC vagy H.265 fájlok
+photos.mostCompatible	Legkompatibilisebb
+photos.mostCompatibleHint	Ha lehet, JPEG vagy MP4/H.264
+photos.expires	Lejár: {date}
+photos.sharedAlbumsEmpty	Az iPhone-odról megosztott és azok az albumok, amelyekre meghívtak, itt jelennek meg.
+photos.videoAria	Videó
+photos.playbackPosition	Lejátszási pozíció
+photos.mute	Némítás
+photos.unmute	Némítás feloldása
+photos.upItemOne	{count} elem
+photos.upItemMany	{count} elem
+photos.notUploaded	Nincs feltöltve.
+photos.stopped	Leállítva
+photos.processing	Feldolgozás…
+photos.sentOf	{sent} / {total}
+photos.pending	Függőben
+photos.stopName	{name} leállítása
+photos.stop	Leállítás
+photos.uploading	Feltöltés
+photos.uploaded	Feltöltve
+photos.finalizing	Feltöltések véglegesítése
+photos.uploadingTo	{items} feltöltése az iCloudba
+photos.allNotUploaded	{items} nincs feltöltve
+photos.someNotUploaded	{count} / {items} nincs feltöltve
+photos.uploadStopped	Feltöltés leállítva
+photos.uploadedItems	{items} feltöltve
+photos.stopUpload	Feltöltés leállítása
+drive.kinds.pdf	PDF-dokumentum
+drive.kinds.png	PNG-kép
+drive.kinds.jpg	JPEG-kép
+drive.kinds.heic	HEIC-kép
+drive.kinds.gif	GIF-kép
+drive.kinds.webp	WebP-kép
+drive.kinds.mp4	MPEG-4-film
+drive.kinds.mov	QuickTime-film
+drive.kinds.mp3	MP3-hang
+drive.kinds.m4a	Apple MPEG-4-hang
+drive.kinds.wav	WAVE-hang
+drive.kinds.txt	Egyszerű szöveges dokumentum
+drive.kinds.md	Markdown-dokumentum
+drive.kinds.csv	Vesszővel tagolt értékek
+drive.kinds.json	JSON-dokumentum
+drive.kinds.zip	ZIP-archívum
+drive.kinds.html	HTML-dokumentum
+drive.kinds.docx	Office Open XML szövegszerkesztő dokumentum
+drive.kinds.doc	Microsoft Word-dokumentum
+drive.kinds.xlsx	Office Open XML táblázat
+drive.kinds.pptx	Office Open XML bemutató
+drive.kinds.pages	Pages-dokumentum
+drive.kinds.numbers	Numbers-táblázat
+drive.kinds.key	Keynote-bemutató
+drive.title	Drive
+drive.sort.name	Név
+drive.sort.date	Dátum
+drive.sort.kind	Típus
+drive.sort.size	Méret
+drive.today	Ma
+drive.yesterday	Tegnap
+drive.todayAt	Ma, {time}
+drive.yesterdayAt	Tegnap, {time}
+drive.deleteNamed	Most törlöd: „{name}”?
+drive.deleteMany	Most törlöd ezt a(z) {count} elemet?
+drive.cantUndo	Ez nem vonható vissza.
+drive.delete	Törlés
+drive.loading	Betöltés…
+drive.deletedEmpty	A Nemrég törölt mappa üres.
+drive.fromFolder	Innen: {folder}
+drive.recentsEmpty	A megnyitott fájlok itt jelennek meg, a legújabb elöl.
+drive.downloadCopy	Másolat letöltése
+drive.previous7	Előző 7 nap
+drive.previous30	Előző 30 nap
+drive.folder	Mappa
+drive.appLibrary	Alkalmazáskönyvtár
+drive.extFile	{ext}-fájl
+drive.document	Dokumentum
+drive.info.kind	Típus
+drive.info.contents	Tartalom
+drive.info.size	Méret
+drive.info.where	Hely
+drive.info.created	Létrehozva
+drive.info.modified	Módosítva
+drive.info.folderInfo	Mappa adatai
+drive.info.fileInfo	Fájl adatai
+drive.info.done	Kész
+drive.itemOne	{count} elem
+drive.itemMany	{count} elem
+drive.itemsAvailable	{items}, {available} szabad
+drive.daysLeftOne	1 nap
+drive.daysLeftMany	{count} nap
+drive.deleteAnyway	Törlés mindenképp
+drive.stopped	Befejezés előtt leállt
+drive.uploadFolders	Mappák feltöltése az iCloud Drive-ra
+drive.uploadFiles	Feltöltés az iCloud Drive-ra
+drive.viewAs	Nézet
+drive.grid	Rács
+drive.list	Lista
+drive.sortBy	Rendezés
+drive.newFolder	Új mappa
+drive.downloadSelected	A kijelöltek másolatának letöltése
+drive.selectToDownload	Jelölj ki valamit a letöltéshez
+drive.download	Letöltés
+drive.upload	Feltöltés
+drive.files	Fájlok
+drive.folderOption	Mappa
+drive.reverseOrder	Kattints a sorrend megfordításához
+drive.sortByName	Rendezés: {name}
+drive.untitledFolder	Névtelen mappa
+drive.newFolderName	Új mappa neve
+drive.emptyFolder	Ez a mappa üres.
+drive.keepBoth	Mindkettő megtartása
+drive.replace	Csere
+drive.downloadCopies	{count} másolat letöltése
+drive.copy	Másolás
+drive.moveToFolder	Áthelyezés mappába
+drive.deleteItems	{count} elem törlése
+drive.keepOnComputer	Megtartás ezen a számítógépen
+drive.open	Megnyitás
+drive.getInfo	Infók
+drive.duplicate	Kettőzés
+drive.rename	Átnevezés
+drive.paste	Beillesztés
+drive.renameItem	{name} átnevezése
+drive.more	Továbbiak
+drive.downloading	Letöltés…
+drive.moveOne	{name} áthelyezése
+drive.moveMany	{count} elem áthelyezése
+drive.moveHere	Áthelyezés ide
+drive.cancel	Mégse
+drive.byOption	{name} szerint
+drive.actionsFor	Műveletek: {name}
+drive.recover	Visszaállítás
+drive.recents	Legutóbbiak
+drive.close	Bezárás
+drive.someNotRecovered	{total} elemből {count} nem állítható vissza: {reason}
+drive.someNotDeleted	{total} elemből {count} nem törölhető: {reason}
+drive.someNotMoved	{total} elemből {count} nem helyezhető át: {reason}
+drive.someNotCopied	{total} elemből {count} nem másolható: {reason}
+drive.icloudDrive	iCloud Drive
+drive.recentlyDeleted	Nemrég törölt
+drive.folderPath	Mappa útvonala
+drive.destinationFolder	Célmappa
+drive.alreadyHereOne	„{name}” már szerepel ebben a mappában
+drive.alreadyHereMany	{count} ilyen nevű elem már szerepel ebben a mappában
+drive.nameInvalid	A(z) „{name}” név érvénytelen. Válassz másik nevet.
+drive.nameDotFile	A fájl neve nem kezdődhet „.” (pont) karakterrel. Válassz másik nevet.
+drive.nameDotFolder	A mappa neve nem kezdődhet „.” (pont) karakterrel. Válassz másik nevet.
+drive.nameCantUse	A(z) „{name}” név nem használható. Próbálj rövidebb vagy írásjelek nélküli nevet.
+drive.nameTaken	A(z) „{name}” név már foglalt. Válassz másik nevet.
+drive.nowAdded	{items} hozzáadva
+drive.nowChanged	{items} módosult
+drive.nowRemoved	{items} eltávolítva
+drive.nowHolds	Ebben a mappában most {items} van
+drive.nowChangedSince	{holds}, közben egy másik eszközön ez történt: {said}. A teljes tartalmával együtt a Nemrég törölt mappába kerül.
+drive.nowChangedPlain	{holds}. Mióta itt megjelent, egy másik eszközön megváltozott. A teljes tartalmával együtt a Nemrég törölt mappába kerül.

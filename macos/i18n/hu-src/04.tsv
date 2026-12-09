@@ -1,0 +1,315 @@
+calendar.newEvent	Új esemény
+calendar.event	Esemény
+calendar.views.day	Nap
+calendar.views.week	Hét
+calendar.views.month	Hónap
+calendar.views.year	Év
+calendar.repeatNever	Soha
+calendar.repeatSimple.never	Soha
+calendar.repeatSimple.daily	Minden nap
+calendar.repeatSimple.weekly	Minden héten
+calendar.repeatSimple.monthly	Minden hónapban
+calendar.repeatSimple.yearly	Minden évben
+calendar.every.dayOne	Minden nap
+calendar.every.weekOne	Minden héten
+calendar.every.monthOne	Minden hónapban
+calendar.every.yearOne	Minden évben
+calendar.every.dayMany	{count} naponta
+calendar.every.weekMany	{count} hetente
+calendar.every.monthMany	{count} havonta
+calendar.every.yearMany	{count} évente
+calendar.repeatOnPosition	{every}, {which}
+calendar.repeatOnPositionOf	{every}, {month} {which}
+calendar.repeatOnDays	{every}, ezeken a napokon: {days}
+calendar.repeatOnDates	{every}, ezeken a napokon: {dates}
+calendar.repeatInMonths	{every}, ezekben a hónapokban: {months}
+calendar.until	{repeat}, eddig: {date}
+calendar.times	{repeat}, {count} alkalommal
+calendar.positionN	{n}. {weekday}
+calendar.positionLast	utolsó {weekday}
+calendar.alerts.atTime	Az esemény időpontjában
+calendar.alerts.m5	5 perccel előtte
+calendar.alerts.m15	15 perccel előtte
+calendar.alerts.m30	30 perccel előtte
+calendar.alerts.h1	1 órával előtte
+calendar.alerts.h2	2 órával előtte
+calendar.alerts.d1	1 nappal előtte
+calendar.alerts.d2	2 nappal előtte
+calendar.alerts.onDay9	Az esemény napján (9:00)
+calendar.alerts.d1at9	1 nappal előtte (9:00)
+calendar.alerts.d2at9	2 nappal előtte (9:00)
+calendar.alerts.w1at9	1 héttel előtte (9:00)
+calendar.alerts.daysBefore	{count} nappal előtte
+calendar.alerts.dayBefore	1 nappal előtte
+calendar.alerts.hoursBefore	{count} órával előtte
+calendar.alerts.hourBefore	1 órával előtte
+calendar.alerts.minutesBefore	{count} perccel előtte
+calendar.alerts.daysAfter	{count} nappal utána
+calendar.alerts.dayAfter	1 nappal utána
+calendar.alerts.hoursAfter	{count} órával utána
+calendar.alerts.hourAfter	1 órával utána
+calendar.alerts.minutesAfter	{count} perccel utána
+calendar.refresh.hour	Óránként
+calendar.refresh.day	Naponta
+calendar.refresh.week	Hetente
+calendar.refresh.asked	Csak kérésre
+calendar.guests.title	Vendégek
+calendar.guests.one	1 vendég
+calendar.guests.many	{count} vendég
+calendar.guests.guest	Vendég
+calendar.guests.organizer	Szervező
+calendar.guests.you	Te
+calendar.guests.accepted	Elfogadta
+calendar.guests.declined	Elutasította
+calendar.guests.tentative	Talán
+calendar.guests.pending	Nem válaszolt
+calendar.completeReminder	{title} elvégzése
+calendar.delete	Törlés
+calendar.remove	Eltávolítás
+calendar.unsubscribe	Leiratkozás
+calendar.deleteTitle	Törlöd: „{title}”?
+calendar.deleted	Törölve: „{title}”
+calendar.undo	Visszavonás
+calendar.subscriptions	Előfizetések
+calendar.other	Egyéb
+calendar.addCalendar	Naptár hozzáadása
+calendar.renameCalendar	{title} átnevezése
+calendar.untitled	Névtelen
+calendar.newCalendarName	Új naptár neve
+calendar.back	Vissza
+calendar.cancel	Mégse
+calendar.newEventAria	Új esemény
+calendar.more	Továbbiak
+calendar.goToDate	Ugrás dátumra
+calendar.date	Dátum
+calendar.search	Keresés
+calendar.searchAria	Keresés az eseményekben
+calendar.none	Nincs
+calendar.rename	Átnevezés
+calendar.colour	Szín
+calendar.refreshMenu	Frissítés
+calendar.refreshNow	Frissítés most
+calendar.defaultAlert	Alapértelmezett értesítés
+calendar.defaultAllDayAlert	Alapértelmezett egész napos értesítés
+calendar.deleteCalendar	Naptár törlése
+calendar.newCalendar	Új naptár
+calendar.newSubscription	Új előfizetés
+calendar.addCalDav	CalDAV-fiók hozzáadása
+calendar.showAll	Összes mutatása
+calendar.hideAll	Összes elrejtése
+calendar.removeAccount	Fiók eltávolítása
+calendar.showCalendars	Naptárak mutatása
+calendar.showWeekNumbers	Hetek számának mutatása
+calendar.edit	Szerkesztés
+calendar.show	Megjelenítés
+calendar.duplicate	Kettőzés
+calendar.copy	Másolás
+calendar.calendar	Naptár
+calendar.openInMaps	Megnyitás a Térképekben
+calendar.repeating	Ez egy ismétlődő esemény.
+calendar.deleteOnlyThis	Csak ennek az eseménynek a törlése
+calendar.deleteFuture	Az összes jövőbeli esemény törlése
+calendar.deleteAll	Az összes esemény törlése
+calendar.onlyThis	Csak ez az esemény
+calendar.allFuture	Az összes jövőbeli esemény
+calendar.allEvents	Az összes esemény
+calendar.previousMonth	Előző hónap
+calendar.nextMonth	Következő hónap
+calendar.findTimeZone	Időzóna keresése
+calendar.cityOrRegion	Város vagy régió
+calendar.title	Cím
+calendar.addLocation	Helyszín hozzáadása
+calendar.location	Helyszín
+calendar.starts	Kezdés
+calendar.ends	Befejezés
+calendar.alert	Értesítés
+calendar.secondAlert	Második értesítés
+calendar.loading	Betöltés
+calendar.repeat	Ismétlés
+calendar.addUrl	URL hozzáadása
+calendar.url	URL
+calendar.addNotes	Jegyzet hozzáadása
+calendar.notes	Jegyzetek
+calendar.close	Bezárás
+calendar.save	Mentés
+calendar.add	Hozzáadás
+calendar.colours.red	Piros
+calendar.colours.orange	Narancs
+calendar.colours.yellow	Sárga
+calendar.colours.green	Zöld
+calendar.colours.blue	Kék
+calendar.colours.purple	Lila
+calendar.colours.brown	Barna
+calendar.quickEvent	Gyors esemény
+calendar.quickEventAria	Esemény, ahogyan kimondanád
+calendar.allDay	Egész nap
+calendar.allDayUntil	Egész nap, eddig: {day}
+calendar.allDayLower	egész napos
+calendar.setUpNextcloud	Nextcloud-szerver beállítása
+calendar.newSubscriptionTitle	Új naptár-előfizetés
+calendar.noon	Dél
+calendar.repeatCustom	Egyéni
+calendar.today	Ma
+calendar.moreCount	még {count}
+calendar.showInReminders	Megjelenítés az Emlékeztetőkben
+calendar.approveInBrowser	Hagyd jóvá a Skykeepet a böngésződben megnyílt oldalon. Ezután itt magától befejeződik.
+contacts.title	Kontaktok
+contacts.label.mobile	mobil
+contacts.label.appleWatch	Apple Watch
+contacts.label.home	otthoni
+contacts.label.work	munkahelyi
+contacts.label.school	iskolai
+contacts.label.main	fő
+contacts.label.homeFax	otthoni fax
+contacts.label.workFax	munkahelyi fax
+contacts.label.otherFax	egyéb fax
+contacts.label.pager	személyhívó
+contacts.label.phone	telefon
+contacts.label.other	egyéb
+contacts.label.homepage	honlap
+contacts.label.blog	blog
+contacts.label.anniversary	évforduló
+contacts.label.birthday	születésnap
+contacts.label.mother	anya
+contacts.label.father	apa
+contacts.label.parent	szülő
+contacts.label.brother	fiútestvér
+contacts.label.sister	lánytestvér
+contacts.label.son	fia
+contacts.label.daughter	lánya
+contacts.label.child	gyermek
+contacts.label.friend	barát
+contacts.label.spouse	házastárs
+contacts.label.partner	partner
+contacts.label.assistant	asszisztens
+contacts.label.manager	felettes
+contacts.add.phone	telefon
+contacts.add.email	e-mail
+contacts.add.url	hivatkozás
+contacts.nameField.prefix	Előtag
+contacts.nameField.phoneticFirstName	Utónév kiejtése
+contacts.nameField.middleName	Középső név
+contacts.nameField.phoneticLastName	Vezetéknév kiejtése
+contacts.nameField.suffix	Utótag
+contacts.nameField.nickname	Becenév
+contacts.nameField.jobTitle	Beosztás
+contacts.nameField.department	Részleg
+contacts.nameField.phoneticCompany	Cégnév kiejtése
+contacts.kind.phone	Telefon
+contacts.kind.email	E-mail
+contacts.kind.url	URL
+contacts.kind.date	Dátum
+contacts.kind.related	Kapcsolódó név
+contacts.kind.profile	Közösségi profil
+contacts.kind.im	Azonnali üzenet
+contacts.hint.related	Név
+contacts.hint.profile	Felhasználónév
+contacts.hint.im	Felhasználónév
+contacts.importTitle	Kontaktok importálása
+contacts.mergedOne	{count} kártya egyesítve egybe: {name}.
+contacts.mergedMany	{count} ember kártyái egyesítve.
+contacts.undo	Visszavonás
+contacts.tryAgain	Újra
+contacts.untitledList	Névtelen lista
+contacts.delete	Törlés
+contacts.newList	Új lista
+contacts.addToList	Hozzáadás listához
+contacts.editContact	Kontakt szerkesztése
+contacts.makeMine	Legyen ez a saját kártyám
+contacts.exportVcard	vCard exportálása
+contacts.deleteContact	Kontakt törlése
+contacts.deleteOneTitle	Törlöd: {name}?
+contacts.deleteOneBody	A kártya minden eszközön törlődik a Kontaktokból.
+contacts.deleteManyTitle	Törölsz {count} kontaktot?
+contacts.deleteManyBody	Minden eszközön törlődnek a Kontaktokból.
+contacts.allContacts	Összes kontakt
+contacts.renameList	{name} átnevezése
+contacts.newListName	Új lista neve
+contacts.renameListMenu	Lista átnevezése
+contacts.deleteList	Lista törlése
+contacts.countOne	{count} kontakt
+contacts.countMany	{count} kontakt
+contacts.more	Továbbiak
+contacts.newContactAria	Új kontakt
+contacts.newContactTitle	Új kontakt
+contacts.search	Keresés
+contacts.searchAria	Keresés a kontaktokban
+contacts.list	Lista
+contacts.importMenu	Kontaktok importálása
+contacts.exportList	„{name}” exportálása
+contacts.exportAll	Összes kontakt exportálása
+contacts.jumpToLetter	Ugrás betűre
+contacts.deleteContactAria	Kontakt törlése
+contacts.removeFromList	Eltávolítás a listából
+contacts.deleteCard	Kártya törlése
+contacts.editPhoto	Fotó szerkesztése
+contacts.addPhoto	Fotó hozzáadása
+contacts.editHeading	Kontakt szerkesztése
+contacts.newHeading	Új kontakt
+contacts.first	Utónév
+contacts.phoneticFirst	Utónév kiejtése
+contacts.middle	Középső
+contacts.last	Vezetéknév
+contacts.phoneticLast	Vezetéknév kiejtése
+contacts.company	Cég
+contacts.phoneticCompanyShort	Cégnév kiejtése
+contacts.noLabel	nincs címke
+contacts.custom	Egyéni
+contacts.dateN	{n}. dátum
+contacts.birthday	Születésnap
+contacts.removeBirthday	Születésnap eltávolítása
+contacts.address	Cím
+contacts.notes	Jegyzetek
+contacts.saving	Mentés
+contacts.save	Mentés
+contacts.addContact	Kontakt hozzáadása
+contacts.copy	{label} másolása
+contacts.copyAddress	{label} cím másolása
+contacts.street	Utca
+contacts.city	Város
+contacts.state	Megye
+contacts.postcode	Irányítószám
+contacts.country	Ország
+contacts.day	Nap
+contacts.month	Hónap
+contacts.year	Év
+contacts.fieldMonth	{label}, hónap
+contacts.fieldDay	{label}, nap
+contacts.fieldYear	{label}, év
+contacts.photo.aria	Kontaktfotó
+contacts.photo.title	Kontaktfotó
+contacts.photo.choose	Válassz egy fotót, vagy húzd ide
+contacts.photo.zoom	Nagyítás
+contacts.photo.file	Fotófájl
+contacts.dupes.title	Ismétlődések
+contacts.dupes.allOne	Mindenkinek egy kártyája van.
+contacts.dupes.intro	Az egyesítés minden kártya tartalmát egyben megtartja: minden számot, e-mail-címet, címet és dátumot, a jegyzeteket és a fotót.
+contacts.dupes.lookAlike	Ezek a kártyák egy embernek tűnnek.
+contacts.dupes.sameName	Azonos név.
+contacts.dupes.samePhone	Azonos telefonszám.
+contacts.dupes.sameEmail	Azonos e-mail-cím.
+contacts.dupes.sameMany	Azonos {list}.
+contacts.dupes.partName	név
+contacts.dupes.partPhone	telefonszám
+contacts.dupes.partEmail	e-mail-cím
+contacts.dupes.noName	Nincs név
+contacts.dupes.merge	{name} egyesítése
+contacts.dupes.mergeAll	Összes egyesítése
+contacts.dupes.mergeButton	Egyesítés
+contacts.kindLower.phone	telefon
+contacts.kindLower.email	e-mail
+contacts.kindLower.url	hivatkozás
+contacts.kindLower.address	cím
+contacts.kindLower.profile	közösségi profil
+contacts.kindLower.date	dátum
+contacts.kindLower.related	kapcsolódó név
+contacts.kindLower.im	azonnali üzenet
+contacts.addressPart	{part}, {n}. cím
+contacts.addField	Mező hozzáadása
+contacts.cancel	Mégse
+contacts.edit	Szerkesztés
+contacts.undoMerge	Egyesítés visszavonása
+contacts.myCard	Saját kártyám
+contacts.showInMaps	Megjelenítés a Térképekben
+contacts.me	én
+contacts.mergeUndone	Egyesítés visszavonva.

@@ -1,0 +1,241 @@
+shortcuts.title	Billentyűparancsok
+shortcuts.byApp	Billentyűparancsok appok szerint
+shortcuts.done	Kész
+shortcuts.or	vagy
+shortcuts.apps.everywhere	Mindenhol
+shortcuts.apps.notes	Jegyzetek
+shortcuts.apps.reminders	Emlékeztetők
+shortcuts.apps.calendar	Naptár
+shortcuts.apps.contacts	Kontaktok
+shortcuts.apps.drive	Drive
+shortcuts.apps.photos	Fotók
+shortcuts.actions.syncTheAppInFront	Az elöl lévő app szinkronizálása
+shortcuts.actions.settings	Beállítások
+shortcuts.actions.showOrHideTheSidebar	Oldalsáv megjelenítése vagy elrejtése
+shortcuts.actions.keyboardShortcuts	Billentyűparancsok
+shortcuts.actions.newNote	Új jegyzet
+shortcuts.actions.newFolder	Új mappa
+shortcuts.actions.searchThisFolder	Keresés ebben a mappában
+shortcuts.actions.searchAllNotes	Keresés az összes jegyzetben
+shortcuts.actions.previousNote	Előző jegyzet
+shortcuts.actions.nextNote	Következő jegyzet
+shortcuts.actions.deleteNote	Jegyzet törlése
+shortcuts.actions.finishEditing	Szerkesztés befejezése
+shortcuts.actions.addOrEditALink	Hivatkozás hozzáadása vagy szerkesztése
+shortcuts.actions.checklist	Ellenőrzőlista
+shortcuts.actions.tickTheItem	Az elem kipipálása
+shortcuts.actions.newReminder	Új emlékeztető
+shortcuts.actions.newList	Új lista
+shortcuts.actions.makeASubtask	Alfeladattá alakítás
+shortcuts.actions.moveASubtaskBackOut	Alfeladat visszahelyezése
+shortcuts.actions.tick	Kipipálás
+shortcuts.actions.edit	Szerkesztés
+shortcuts.actions.showDetails	Részletek mutatása
+shortcuts.actions.flag	Megjelölés
+shortcuts.actions.complete	Kész
+shortcuts.actions.dueToday	Esedékes ma
+shortcuts.actions.showOrHideCompleted	Készek mutatása vagy elrejtése
+shortcuts.actions.showAllSubtasks	Összes alfeladat mutatása
+shortcuts.actions.hideAllSubtasks	Összes alfeladat elrejtése
+shortcuts.actions.search	Keresés
+shortcuts.actions.day	Nap
+shortcuts.actions.week	Hét
+shortcuts.actions.month	Hónap
+shortcuts.actions.year	Év
+shortcuts.actions.today	Ma
+shortcuts.actions.goToDate	Ugrás dátumra
+shortcuts.actions.previous	Előző
+shortcuts.actions.next	Következő
+shortcuts.actions.newEvent	Új esemény
+shortcuts.actions.duplicateEvent	Esemény kettőzése
+shortcuts.actions.copyEvent	Esemény másolása
+shortcuts.actions.pasteEvent	Esemény beillesztése
+shortcuts.actions.nudgeTheSelectedEvent	A kijelölt esemény mozgatása
+shortcuts.actions.undoTheLastChangeOrDeletion	Az utolsó módosítás vagy törlés visszavonása
+shortcuts.actions.newContact	Új kontakt
+shortcuts.actions.editContact	Kontakt szerkesztése
+shortcuts.actions.deleteContact	Kontakt törlése
+shortcuts.actions.selectAll	Összes kijelölése
+shortcuts.actions.open	Megnyitás
+shortcuts.actions.enclosingFolder	Tartalmazó mappa
+shortcuts.actions.quickPreview	Gyorsnézet
+shortcuts.actions.rename	Átnevezés
+shortcuts.actions.moveToRecentlyDeleted	Áthelyezés a Nemrég törölt mappába
+shortcuts.actions.favourite	Kedvenc
+shortcuts.actions.info	Infó
+shortcuts.actions.zoomToFitOrFullSize	Igazítás vagy teljes méret
+shortcuts.actions.zoomIn	Nagyítás
+shortcuts.actions.zoomOut	Kicsinyítés
+shortcuts.actions.resetZoom	Nagyítás visszaállítása
+shortcuts.actions.playAVideoOrLivePhoto	Videó vagy Live Photo lejátszása
+shortcuts.actions.closeTheViewer	A nézegető bezárása
+downloads.doneOf	{done} / {total}
+downloads.preparingFound	Előkészítés… {count} találat
+downloads.preparing	Előkészítés…
+downloads.paused	Szüneteltetve
+downloads.didntDownload	Nem töltődött le
+downloads.someDownloaded	{count} letöltve
+downloads.stopped	Leállítva
+downloads.cancelledAfter	Megszakítva {count} után
+downloads.cancelled	Megszakítva
+downloads.someDidntDownload	{count} nem töltődött le
+downloads.downloaded	Letöltve
+downloads.downloadingName	{name} letöltése
+downloads.downloading	Letöltés…
+downloads.oneUnfinished	Egy letöltés nem fejeződött be
+downloads.someUnfinished	Néhány letöltés nem fejeződött be
+downloads.oneCancelled	Letöltés megszakítva
+downloads.manyCancelled	Letöltések megszakítva
+downloads.nameDownloaded	{name} letöltve
+downloads.finished	A letöltések befejeződtek
+downloads.resume	Folytatás
+downloads.tryAgain	Újra
+downloads.title	Letöltések
+downloads.hideFailed	Ami nem töltődött le, elrejtése
+downloads.showFailed	Ami nem töltődött le, mutatása
+downloads.forgetName	{name} elfelejtése
+downloads.dontOfferTitle	Ne ajánlja fel ennek a folytatását
+downloads.cancel	Mégse
+downloads.done	Kész
+downloads.showInFolder	Megjelenítés a mappában
+downloads.dontOffer	Ne ajánlja fel a folytatást
+uploads.couldntBeMade	Nem sikerült létrehozni
+uploads.waiting	Várakozás
+uploads.checking	Ellenőrzés
+uploads.someDidntUpload	{count} nem töltődött fel
+uploads.didntUpload	Nem töltődött fel
+uploads.uploadedCancelled	{done} feltöltve, {cancelled} megszakítva
+uploads.uploaded	Feltöltve
+uploads.uploadingName	{name} feltöltése
+uploads.uploadingOf	Feltöltés: {done} / {total}
+uploads.someUnfinished	Néhány feltöltés nem fejeződött be
+uploads.nameUploaded	{name} feltöltve
+uploads.countUploaded	{count} feltöltve
+uploads.cancelName	{name} megszakítása
+uploads.cancel	Mégse
+uploads.done	Kész
+ui.acrossDays	Több napon át
+ui.add	Hozzáadás
+ui.addPhotos	Fotók hozzáadása
+ui.addACalDAVAccount	CalDAV-fiók hozzáadása
+ui.addADateToRepeatIt	Az ismétléshez adj meg egy dátumot.
+ui.addPhotosAndVideos	Fotók és videók hozzáadása
+ui.addresses	Címek
+ui.advancedDataProtection	Fokozott adatvédelem
+ui.albums	Albumok
+ui.allEventsInThisCalendarWillBeDeletedFromEveryDev	A naptár összes eseménye minden eszközről törlődik.
+ui.back	Vissza
+ui.calendar	Naptár
+ui.calendars	Naptárak
+ui.cancel	Mégse
+ui.chooseAnother	Másik választása
+ui.close	Bezárás
+ui.closeEsc	Bezárás (Esc)
+ui.closeDownloads	Letöltések bezárása
+ui.closeUploads	Feltöltések bezárása
+ui.collections	Gyűjtemények
+ui.colour	Szín
+ui.contact	Kontakt
+ui.contactLists	Kontaktlisták
+ui.contactsInThisFile	A fájlban lévő kontaktok
+ui.continue	Folytatás
+ui.daysOfTheMonth	A hónap napjai
+ui.daysOfTheWeek	A hét napjai
+ui.deleteDelete	Törlés (Delete)
+ui.deleteAll	Összes törlése
+ui.deleteNow	Törlés most
+ui.deletePermanently	Végleges törlés
+ui.deletePhoto	Fotó törlése
+ui.deletePermanentlyDelete	Végleges törlés (Delete)
+ui.details	Részletek
+ui.dismiss	Elvetés
+ui.done	Kész
+ui.download	Letöltés
+ui.downloadOptions	Letöltési beállítások
+ui.downloadTheOriginal	Az eredeti letöltése
+ui.duplicatesFound	Ismétlődések találhatók
+ui.earlier	Korábban
+ui.endSlideshow	Diavetítés vége
+ui.endSlideshowEsc	Diavetítés vége (Esc)
+ui.eventsFound	Talált események
+ui.eventsInThisFile	A fájlban lévő események
+ui.everyReminderInItIsDeletedTooOnAllYourDevices	A benne lévő összes emlékeztető is törlődik, az összes eszközödön.
+ui.exitFullScreen	Kilépés a teljes képernyőből
+ui.exitFullScreenEsc	Kilépés a teljes képernyőből (Esc)
+ui.exportVCards	vCardok exportálása
+ui.favorite	Kedvenc
+ui.includingEdits	Szerkesztésekkel együtt
+ui.info	Infó
+ui.infoI	Infó (I)
+ui.itWillBeDeletedFromAllYourDevices	Az összes eszközödről törlődik.
+ui.itsCalendarsLeaveThisComputerNothingIsDeletedOnT	A naptárai lekerülnek erről a számítógépről. A szerveren semmi sem törlődik, és a fiókot bármikor újra hozzáadhatod.
+ui.itsEventsLeaveThisComputerYouCanSubscribeAgainAt	Az eseményei lekerülnek erről a számítógépről. Bármikor újra előfizethetsz.
+ui.library	Fotótár
+ui.licences	Licencek
+ui.loadingVideo	Videó betöltése
+ui.loading	Betöltés…
+ui.mediaTypes	Médiatípusok
+ui.month	Hónap
+ui.more	Továbbiak
+ui.newAlbum	Új album
+ui.newAlbumOrFolder	Új album vagy mappa
+ui.newEvent	Új esemény
+ui.newEvent2	Új esemény
+ui.next	Következő
+ui.nextcloudServer	Nextcloud-szerver
+ui.noFoldersHere	Itt nincsenek mappák.
+ui.noListsYet	Még nincs lista
+ui.noPhoneNumbersOrAddressesSaved	Nincs mentett telefonszám vagy cím.
+ui.notRefreshed	Nincs frissítve
+ui.nothingOnThisDay	Ezen a napon nincs semmi.
+ui.open	Megnyitás
+ui.openPageAgain	Oldal megnyitása újra
+ui.openInMaps	Megnyitás a Térképekben
+ui.password	Jelszó
+ui.photos	Fotók
+ui.pictures	Képek
+ui.playInYourVideoPlayer	Lejátszás a videólejátszóban
+ui.preconfigured	Előre beállított
+ui.preconfiguredServers	Előre beállított szerverek
+ui.previous	Előző
+ui.rating	Értékelés
+ui.recover	Visszaállítás
+ui.recoverAll	Összes visszaállítása
+ui.reminderLists	Emlékeztetőlisták
+ui.remove	Eltávolítás
+ui.removeFromAlbum	Eltávolítás az albumból
+ui.removeFromAlbumDelete	Eltávolítás az albumból (Delete)
+ui.selectAContact	Válassz egy kontaktot.
+ui.server	Szerver
+ui.setOnYourIPhoneAndKeptJustAsItIsWhenYouEditHere	Az iPhone-on beállítva, és itt szerkesztéskor is változatlan marad.
+ui.setOnYourIPhoneItRingsAsAnAlarmEvenInAFocusOrOnS	Az iPhone-on beállítva. Ébresztőként szól, Fókusz vagy némítás mellett is.
+ui.setUpANextcloudServer	Nextcloud-szerver beállítása
+ui.sharedAlbums	Megosztott albumok
+ui.sharing	Megosztás
+ui.signInAgain	Bejelentkezés újra
+ui.skykeepReadsItFromThatAddressAndKeepsItUpToDate	A Skykeep arról a címről olvassa be, és naprakészen tartja.
+ui.slideshow	Diavetítés
+ui.slideshowControls	Diavetítés-vezérlők
+ui.startSlideshow	Diavetítés indítása
+ui.subscribe	Előfizetés
+ui.subscribeToACalendar	Előfizetés egy naptárra
+ui.thePasswordIsKeptInYourSystemSKeyringAndOnlyEver	A jelszót a rendszered kulcstartója őrzi, és csak erre a szerverre küldi el.
+ui.thereAreNoCalendarsOnThisAccountYet	Ezen a fiókon még nincs naptár.
+ui.thisAccountHasNoCalendarThatCanTakeNewEvents	Ezen a fiókon nincs olyan naptár, amely új eseményt fogadhat.
+ui.thisListWillBeDeletedFromEveryDeviceTheContactsI	Ez a lista minden eszközről törlődik. A benne lévő kontaktok a Kontaktokban maradnak.
+ui.timeZones	Időzónák
+ui.todayShiftCtrlTToGoToADate	Ma · Shift-Ctrl-T: ugrás dátumra
+ui.unsubscribe	Leiratkozás
+ui.uploadedSoFar	Eddig feltöltve
+ui.uploads	Feltöltések
+ui.urgent	Sürgős
+ui.username	Felhasználónév
+ui.videoControls	Videóvezérlők
+ui.view	Nézet
+ui.years	Évek
+ui.youLlSignInOnYourNextcloudSOwnPageSkykeepFindsYo	A Nextcloud saját oldalán jelentkezel be. A Skykeep magától megtalálja a naptáraidat.
+ui.zoom	Nagyítás
+ui.zoomIn	Nagyítás
+ui.zoomInCtrl	Nagyítás (Ctrl +)
+ui.zoomOut	Kicsinyítés
+ui.zoomOutCtrl	Kicsinyítés (Ctrl −)

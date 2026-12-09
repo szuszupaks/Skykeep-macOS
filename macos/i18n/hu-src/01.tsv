@@ -1,0 +1,189 @@
+common.cancel	Mégse
+common.confirm	Megerősítés
+common.done	Kész
+common.save	Mentés
+common.delete	Törlés
+common.remove	Eltávolítás
+common.open	Megnyitás
+common.close	Bezárás
+common.search	Keresés
+common.notNow	Most nem
+common.showInFolder	Megjelenítés a mappában
+common.copy	Másolás
+common.clear	Törlés
+common.clearing	Törlés…
+common.cancelling	Megszakítás…
+common.gettingReady	Előkészítés…
+common.none	Nincs
+common.error	Hiba
+common.somethingWentWrong	Valami hiba történt. Próbáld újra.
+common.checkingSession	Munkamenet ellenőrzése…
+common.updateNow	Frissítés most
+common.updating	Frissítés…
+common.loading	Betöltés…
+common.clearSearch	Keresés törlése
+common.waitingToSync	Szinkronizálásra vár
+common.refusedLink	Ilyen hivatkozást a Skykeep nem nyithat meg.
+common.notice	Értesítés
+common.show	Megjelenítés
+sidebar.reminders	Emlékeztetők
+sidebar.notes	Jegyzetek
+sidebar.drive	Drive
+sidebar.photos	Fotók
+sidebar.calendar	Naptár
+sidebar.contacts	Kontaktok
+sidebar.settings	Beállítások
+account.settings	Beállítások
+account.notSaved	A bejelentkezés nincs mentve
+account.notKeptNotice	A Skykeep bezárásáig vagy bejelentkezve: indíts el egy rendszerkulcstartót (GNOME Keyring vagy KWallet), hogy bejelentkezve maradj.
+account.appleSignedOut	Az Apple kijelentkeztetett.
+account.localCopyKept	A gépen lévő másolatod megmaradt.
+account.signInAgain	Jelentkezz be újra a szinkronizálás folytatásához. A gépen lévő másolatod megmaradt.
+sync.notSyncedYet	Még nincs szinkronizálva
+sync.updatedJustNow	Épp most frissült
+sync.updatedMinAgo	{count} perce frissült
+sync.updatedHrAgo	{count} órája frissült
+sync.updatedYesterday	Tegnap frissült
+sync.updatedDaysAgo	{count} napja frissült
+sync.notCheckedYet	Még nincs ellenőrizve
+sync.checkedJustNow	Épp most ellenőrizve
+sync.checkedMinAgo	{count} perce ellenőrizve
+sync.checkedHrAgo	{count} órája ellenőrizve
+sync.checkedYesterday	Tegnap ellenőrizve
+sync.checkedDaysAgo	{count} napja ellenőrizve
+sync.syncing	Szinkronizálás…
+sync.someThingsFailed	Néhány dolog nem frissült
+sync.notAvailable	Nem érhető el
+sync.appUpdating	{name} frissítése…
+sync.appFailed	{name} nem frissült: {reason}
+sync.appUnavailable	{name} nem érhető el
+settings.title	Beállítások
+settings.account	Fiók
+settings.yourAppleAccount	Apple-fiókod
+settings.storageUsed	{used} / {total} felhasználva
+settings.storageAvailable	{available} szabad
+settings.readingStorage	Tárhely beolvasása…
+settings.storageAria	Felhasznált iCloud-tárhely
+settings.signOut	Kijelentkezés
+settings.backupTitle	Biztonsági mentés
+settings.backup	iCloud mentése
+settings.backupHint	Eredeti fájlok, naprakészen egy általad választott mappában vagy meghajtón
+settings.inFolder	Helye: {folder} ·
+settings.changeFolder	Mappa módosítása
+settings.chooseFolder	Mappa kiválasztása
+settings.chooseBackupLocation	Válaszd ki, hova mentse az iCloudot
+settings.photosCountOfTotal	{copied} / {total} · {copiedSize} / {totalSize}
+settings.photosBackupProgress	A fotók mentésének állapota
+settings.driveFilesCountAndSizeOne	1 fájl · {size}
+settings.driveFilesCountAndSizeMany	{count} fájl · {size}
+settings.driveFilesOfTotal	{copied} / {total} fájl · {copiedSize} / {totalSize}
+settings.driveBackupProgress	Az iCloud Drive mentésének állapota
+settings.readingDrive	Az iCloud Drive beolvasása
+settings.notInBackup	Nincs a mentésben
+settings.includeHidden	A Rejtett album is
+settings.photos	Fotók
+settings.icloudDrive	iCloud Drive
+settings.driveHint	Minden fájl, a módosult fájlok korábbi változataival együtt
+settings.exportCopy	Másolat exportálása
+settings.exportCopyHint	Egyszeri másolat a jegyzetekről, emlékeztetőkről, kontaktokról, naptárakról és a Drive-ról, bármely app által megnyitható formátumban
+settings.chooseExportLocation	Válaszd ki az export helyét
+settings.export	Exportálás
+settings.exportProgress	Az exportálás állapota
+settings.exportProgressCount	{done} / {total}
+settings.nothingToExport	nincs mit exportálni
+settings.exportCancelled	Az exportálás megszakítva. Nem maradt utána semmi.
+settings.exportedTo	Exportálva ide: {folder}
+settings.thisComputer	Ez a számítógép
+settings.driveFolder	Drive-mappa
+settings.driveFolderFilesHint	Az iCloud Drive-od a Fájlokban és minden más appban
+settings.driveFolderExplorerHint	Az iCloud Drive-od a Fájlkezelőben és minden más appban
+settings.driveUpToDate	Naprakész · {path}
+settings.driveFilesWaitingOne	1 fájl vár — {failure}
+settings.driveFilesWaitingMany	{count} fájl vár — {failure}
+settings.driveFilesUploadingOne	1 fájl feltöltése…
+settings.driveFilesUploadingMany	{count} fájl feltöltése…
+settings.driveFilesWaitingToUploadOne	1 fájl feltöltésre vár
+settings.driveFilesWaitingToUploadMany	{count} fájl feltöltésre vár
+settings.photosFolder	Fotók-mappa
+settings.photosFolderHint	A fotóid dátum és album szerint, minden más app számára
+settings.cachedPictures	Gyorsítótárazott képek
+settings.cachedPicturesHint	Szükség esetén újra letöltődnek.
+settings.clearedHint	{size} törölve. Szükség esetén újra letöltődnek.
+settings.keepPhotosUpTo	Fotók megtartása legfeljebb
+settings.photosOfflineHint	{size} nemrég megtekintett fotó, offline is elérhetően
+settings.diskRoomHint	Egyelőre legfeljebb {size}, hogy maradjon hely a lemezen.
+settings.zeroKB	Nulla KB
+settings.general	Általános
+settings.appearance	Megjelenés
+settings.auto	Automatikus
+settings.light	Világos
+settings.dark	Sötét
+settings.language	Nyelv
+settings.firstDayOfWeek	A hét első napja
+settings.moveChecked	Kipipált elemek automatikus rendezése
+settings.moveCheckedHint	A kipipált listaelemek a többi alá kerülnek
+settings.openAtLogin	Megnyitás bejelentkezéskor
+settings.openAtLoginDesc	A háttérben indul, így az értesítések megszólalnak, a változások pedig szinkronizálódnak
+settings.openAtLoginUnsupported	Ez az asztali környezet magától nem nyit meg appokat bejelentkezéskor. Add hozzá ezt az indítási elemekhez:
+settings.openAtLoginUnavailable	Add hozzá a Skykeepet az asztali környezet indítási appjaihoz, hogy az értesítések megszólaljanak, a változások pedig a bejelentkezéstől kezdve szinkronizálódjanak
+settings.startInTray	Indítás a tálcán
+settings.startInTrayDesc	Bejelentkezéskor az ablak zárva marad, amíg meg nem nyitod a tálcáról
+settings.startInTrayOpen	Bejelentkezéskor az ablak megnyílik
+settings.notifications	Értesítések
+settings.reminderAlerts	Emlékeztető-értesítések
+settings.calendarAlerts	Naptár-értesítések
+settings.noNotificationService	Az értesítések nem jelenhetnek meg: ezen az asztali környezeten nem fut értesítési szolgáltatás.
+settings.softwareUpdate	Szoftverfrissítés
+settings.checkUpdatesAuto	Frissítések automatikus keresése
+settings.checkUpdatesAutoHint	Naponta egyszer, a Skykeep GitHub-os kiadásai közül
+settings.checkForUpdates	Frissítések keresése
+settings.checkingForUpdates	Frissítések keresése…
+settings.updateAvailable	Elérhető a Skykeep {version}
+settings.downloadingUpdate	A Skykeep {version} letöltése
+settings.installWhenFinishTyping	A Skykeep {version} akkor települ, amikor befejezed a gépelést
+settings.installWhenSynced	A Skykeep {version} akkor települ, amikor a változásaid felértek az iCloudba
+settings.installingUpdate	A Skykeep {version} telepítése
+settings.updateFailed	Nem sikerült frissítéseket keresni. Próbáld újra később.
+settings.upToDate	A Skykeep {version} naprakész · {checked}
+settings.versionChecked	Skykeep {version} · {checked}
+settings.updateAndRestart	Frissítés és újraindítás
+settings.devBuildNoUpdate	Ez fejlesztői build, ezért nem frissíti magát.
+settings.packageManagerUpdate	A frissítések a csomagkezelődön keresztül érkeznek.
+settings.flatpakUpdate	A frissítések a Flatpakon keresztül érkeznek.
+settings.storeUpdate	A frissítések a Microsoft Store-on keresztül érkeznek.
+settings.manualUpdate	Ezt a példányt nem a Skykeep telepítője telepítette, ezért nem frissíti magát.
+settings.whatSkykeepTalksTo	Kikkel kommunikál a Skykeep
+settings.apple	Apple
+settings.appleReachDesc	és minden alattuk lévő cím, az iCloudod számára. Ezek a kapcsolatok semmi mást nem érhetnek el.
+settings.calendarAccounts	Naptárfiókok
+settings.noCalendarAccounts	Nincs. Egy hozzáadott Nextcloud- vagy CalDAV-fiók ide a saját szerverét teszi.
+settings.calendarSubscriptions	Naptár-előfizetések
+settings.noCalendarSubscriptions	Nincs. Egy naptár, amelyre előfizetsz, ide a saját címét teszi.
+settings.updates	Frissítések
+settings.noUpdatesReach	Nincs. A Skykeep ezen példányát az a mód frissíti, ahogyan telepítetted.
+settings.githubUpdatesReachDesc	A GitHub kiadási szerverei, a Skykeep új verzióinak kereséséhez és letöltéséhez. Rólad semmit nem küld el.
+settings.saveDiagnosticReport	Diagnosztikai jelentés mentése
+settings.openSourceLicences	Nyílt forráskódú licencek
+settings.licence	Szabad szoftver a GPL-3.0 alatt, garancia nélkül. Nem áll kapcsolatban az Apple-lel.
+settings.signOutTitle	Megtartod az iCloud-adataid másolatát ezen a számítógépen?
+settings.signOutBody	A másolat itt tartja a jegyzeteidet, fotóidat, fájljaidat és minden mást, készen arra, amikor újra bejelentkezel. Az iCloudból egyik esetben sem törlődik semmi.
+settings.keepCopy	Másolat megtartása
+settings.removeFromComputer	Eltávolítás erről a számítógépről
+settings.unsentChangeOne	1 módosítás
+settings.unsentChangeMany	{count} módosítás
+settings.unsentFileOne	1 fájl
+settings.unsentFileMany	{count} fájl
+settings.unsentPhotoOne	1 fotó
+settings.unsentPhotoMany	{count} fotó
+settings.unsentComma	,
+settings.unsentJoin	{first} és {last}
+settings.unsentWarning	{waiting} még nem ért fel az iCloudba. Ha megtartod a másolatot, újra bejelentkezéskor felkerül; ha eltávolítod, elveszik.
+settings.unsentWarningPlural	{waiting} még nem ért fel az iCloudba. Ha megtartod a másolatot, újra bejelentkezéskor felkerülnek; ha eltávolítod, elvesznek.
+settings.photosCountAndSizeOne	{count} fotó · {size}
+settings.photosCountAndSizeMany	{count} fotó · {size}
+settings.photosInBackup	Fotók a mentésben
+settings.driveInBackup	iCloud Drive a mentésben
+settings.includeDrive	Az iCloud Drive is
+settings.home	Kezdőlap
+settings.privacy	Adatvédelem
+settings.sections	A beállítások részei

@@ -1,0 +1,288 @@
+notes.allICloud	Összes iCloud
+notes.recentlyDeleted	Nemrég törölt
+notes.newFolder	Új mappa
+notes.renameFolder	Mappa átnevezése
+notes.deleteFolder	Mappa törlése
+notes.renameNamed	{name} átnevezése
+notes.actionsFor	Műveletek: {name}
+notes.foldersAria	Jegyzetmappák
+notes.folderColumnWidth	A mappaoszlop szélessége
+notes.folderColumnHint	Húzd az átméretezéshez. Dupla kattintással a nevekhez igazodik.
+notes.folder	Mappa
+notes.folderFor	{name} mappája
+notes.thisFolder	Ez a mappa
+notes.searchHeading	Keresés
+notes.searchNamed	Keresés itt: {name}
+notes.searchNotes	Keresés a jegyzetekben
+notes.searchIn	Keresés itt
+notes.countOne	1 jegyzet
+notes.countMany	{count} jegyzet
+notes.viewOptions	Nézetbeállítások
+notes.dateEdited	Módosítás dátuma
+notes.dateCreated	Létrehozás dátuma
+notes.sortTitle	Cím
+notes.groupByDate	Csoportosítás dátum szerint
+notes.newNote	Új jegyzet
+notes.newNoteLabel	Új jegyzet
+notes.note	Jegyzet
+notes.locked	Zárolva
+notes.noAdditionalText	Nincs további szöveg
+notes.pinned	Kitűzve
+notes.today	Ma
+notes.yesterday	Tegnap
+notes.previous7Days	Előző 7 nap
+notes.previous30Days	Előző 30 nap
+notes.earlier	Korábban
+notes.dayAtTime	{day}, {time}
+notes.nothingMatches	Semmi sem egyezik ezzel: „{query}”.
+notes.nothingMatchesInFolder	Ebben a mappában semmi sem egyezik ezzel: „{query}”.
+notes.trashEmpty	A Nemrég törölt mappa üres.
+notes.emptyHint	Az itt írt jegyzetek az összes eszközödön megjelennek.
+notes.arriving	A jegyzeteid letöltése az iCloudból…
+notes.notFound	Ez a jegyzet nincs a jegyzeteid között. Lehet, hogy törölték, vagy valaki másé.
+notes.deleteNamed	Törlöd: „{name}”?
+notes.deleteFolderBody	Minden jegyzet és almappa törlődik.
+notes.deleteToTrashBody	A Nemrég törölt mappába kerül, ahonnan visszaállíthatod.
+notes.deleteNowTitle	Most törlöd ezt a jegyzetet?
+notes.deleteNowBody	Azonnal törlődik. Ez a művelet nem vonható vissza.
+notes.saving	Mentés…
+notes.saved	Mentve
+notes.format	Formázás
+notes.formatHint	Válassz egy stílust a szöveghez
+notes.addAttachment	Kép vagy fájl hozzáadása
+notes.addToNote	Hozzáadás a jegyzethez
+notes.addingToNote	Hozzáadás a jegyzethez
+notes.addedFile	Hozzáadva: „{name}”
+notes.addedFiles	{count} fájl hozzáadva
+notes.addedSomeFiles	{added} / {total} fájl hozzáadva
+notes.moreNotAddedOne	{reason} További 1 sem került be.
+notes.moreNotAddedMany	{reason} További {count} sem került be.
+notes.makeChecklist	Ellenőrzőlista készítése
+notes.exportMarkdown	Exportálás Markdownként
+notes.pin	Jegyzet kitűzése
+notes.unpin	Kitűzés megszüntetése
+notes.recover	Visszaállítás
+notes.deleteNow	Törlés most
+notes.lockNow	Zárolás most
+notes.lockNowHint	Minden megnyitott jegyzet újra zárolása
+notes.lockedReadOnly	A zárolt jegyzetek itt csak olvashatók. Az iPhone-odon, iPadeden vagy Maceden szerkesztheted őket.
+notes.textNotHere	Ennek a jegyzetnek a szövege még nincs itt. Ha a következő szinkronizálás után sem jelenik meg, a Skykeep nem tudja olvasni, de biztonságban van az iCloudban: nyisd meg az iPhone-odon, iPadeden vagy Maceden.
+notes.openingEllipsis	Megnyitás…
+notes.recoverToEdit	A szerkesztéshez állítsd vissza ezt a jegyzetet.
+notes.readOnly	Itt csak olvasható, hogy minden benne lévő biztonságban maradjon. Egy gyors szerkesztés az iPhone-odon, iPadeden vagy Maceden általában újra szerkeszthetővé teszi.
+notes.selectNote	Válassz egy jegyzetet.
+notes.lockedAria	{name}, zárolva
+notes.lockedTitle	Ez a jegyzet zárolva van
+notes.lockedLede	Add meg a jegyzet jelszavát az olvasáshoz.
+notes.password	Jelszó
+notes.notePassword	A jegyzet jelszava
+notes.unlock	Feloldás
+notes.unlocking	Feloldás…
+notes.wrongPassword	A jelszó nem egyezik. Próbáld újra.
+notes.showHint	Emlékeztető mutatása
+notes.hint	Emlékeztető: {hint}
+notes.noHint	Ehhez a jegyzethez nincs emlékeztető.
+notes.addLink	Hivatkozás hozzáadása
+notes.editLink	Hivatkozás szerkesztése
+notes.removeLink	Hivatkozás eltávolítása
+notes.linkTo	Hivatkozás ide
+notes.linkPlaceholder	Írj be vagy illessz be egy hivatkozást
+notes.linkText	Szöveg
+notes.linkTextPlaceholder	Megjelenítendő szöveg (nem kötelező)
+notes.linkWrong	Ezt a hivatkozást a Jegyzetek nem tudja megnyitni. Próbálj webcímet vagy e-mail-címet.
+notes.opening	Megnyitás
+notes.openInDefaultApp	Megnyitás az alapértelmezett appban
+notes.openNamed	{name} megnyitása
+notes.couldntOpen	Nem sikerült megnyitni: {reason}
+notes.recording	Felvétel
+notes.attachment	Melléklet
+notes.drawing	Rajz
+notes.fileBadge	FÁJL
+notes.tableUnread	Táblázat – itt még nem jeleníthető meg. A többi eszközödön változatlan.
+notes.changeOnApple	Módosításhoz nyisd meg egy Apple-eszközön
+notes.addRowAbove	Sor beszúrása fölé
+notes.addRowBelow	Sor beszúrása alá
+notes.addColumnBefore	Oszlop beszúrása elé
+notes.addColumnAfter	Oszlop beszúrása mögé
+notes.deleteRow	Sor törlése
+notes.deleteColumn	Oszlop törlése
+notes.editorHelp	A Tab behúz. Escape, majd Tab: továbblépés.
+notes.checklistItem	Ellenőrzőlista-elem
+notes.textStyle	Szövegstílus
+notes.bold	Félkövér
+notes.italic	Dőlt
+notes.underline	Aláhúzott
+notes.strikethrough	Áthúzott
+notes.line	Sor
+notes.decreaseIndent	Behúzás csökkentése
+notes.increaseIndent	Behúzás növelése
+notes.moveLineUp	Sor feljebb
+notes.moveLineDown	Sor lejjebb
+notes.blockQuote	Idézetblokk
+notes.textColour	Szövegszín
+notes.noColour	Nincs szín
+notes.purple	Lila
+notes.pink	Rózsaszín
+notes.orange	Narancs
+notes.mint	Menta
+notes.blue	Kék
+notes.paragraphStyle	Bekezdésstílus
+notes.styleTitle	Cím
+notes.styleHeading	Fejléc
+notes.styleSubheading	Alfejléc
+notes.styleBody	Szövegtörzs
+notes.styleMono	Fix szélességű
+notes.styleBulleted	Felsorolásjeles lista
+notes.styleDashed	Gondolatjeles lista
+notes.styleNumbered	Számozott lista
+reminders.title	Emlékeztetők
+reminders.smartList	Intelligens lista
+reminders.newReminder	Új emlékeztető
+reminders.smart.today	Ma
+reminders.smart.scheduled	Ütemezett
+reminders.smart.all	Összes
+reminders.smart.flagged	Megjelölt
+reminders.smart.completed	Kész
+reminders.today	Ma
+reminders.tomorrow	Holnap
+reminders.todayAt	Ma {time}
+reminders.tomorrowAt	Holnap {time}
+reminders.repeat.never	Soha
+reminders.repeat.hourly	Óránként
+reminders.repeat.daily	Naponta
+reminders.repeat.weekdays	Hétköznap
+reminders.repeat.weekends	Hétvégén
+reminders.repeat.weekly	Hetente
+reminders.repeat.biweekly	Kéthetente
+reminders.repeat.monthly	Havonta
+reminders.repeat.every3Months	3 havonta
+reminders.repeat.every6Months	6 havonta
+reminders.repeat.yearly	Évente
+reminders.repeat.custom	Egyéni
+reminders.repeat.repeats	Ismétlődik
+reminders.every.Day	Minden nap
+reminders.every.Week	Minden héten
+reminders.every.Month	Minden hónapban
+reminders.every.Year	Minden évben
+reminders.every.Hour	Minden órában
+reminders.every.DayMany	{count} naponta
+reminders.every.WeekMany	{count} hetente
+reminders.every.MonthMany	{count} havonta
+reminders.every.YearMany	{count} évente
+reminders.every.HourMany	{count} óránként
+reminders.repeats.Day	Minden nap ismétlődik
+reminders.repeats.Week	Minden héten ismétlődik
+reminders.repeats.Month	Minden hónapban ismétlődik
+reminders.repeats.Year	Minden évben ismétlődik
+reminders.repeats.Hour	Minden órában ismétlődik
+reminders.repeats.DayMany	{count} naponta ismétlődik
+reminders.repeats.WeekMany	{count} hetente ismétlődik
+reminders.repeats.MonthMany	{count} havonta ismétlődik
+reminders.repeats.YearMany	{count} évente ismétlődik
+reminders.repeats.HourMany	{count} óránként ismétlődik
+reminders.repeats.sentence	{repeats}.
+reminders.repeats.sentenceOn	{repeats}, {on}.
+reminders.repeats.onDays	ezeken a napokon: {days}
+reminders.repeats.onDay	a hónap {day}. napján
+reminders.repeats.inMonth	ebben a hónapban: {month}
+reminders.repeats.onPhoneDays	az iPhone-on kiválasztott napokon
+reminders.unit.DayOne	nap
+reminders.unit.DayMany	nap
+reminders.unit.WeekOne	hét
+reminders.unit.WeekMany	hét
+reminders.unit.MonthOne	hónap
+reminders.unit.MonthMany	hónap
+reminders.unit.YearOne	év
+reminders.unit.YearMany	év
+reminders.unit.HourOne	óra
+reminders.unit.HourMany	óra
+reminders.priority.none	Nincs
+reminders.priority.high	Magas
+reminders.priority.medium	Közepes
+reminders.priority.low	Alacsony
+reminders.priority.highAria	Magas prioritás
+reminders.priority.mediumAria	Közepes prioritás
+reminders.priority.lowAria	Alacsony prioritás
+reminders.heading.morning	Reggel
+reminders.heading.afternoon	Délután
+reminders.heading.tonight	Este
+reminders.heading.overdue	Lejárt
+reminders.search	Keresés
+reminders.searchAria	Keresés az emlékeztetőkben
+reminders.listName	Lista neve
+reminders.newListName	Új lista neve
+reminders.lists	Listák
+reminders.hideCompleted	Készek elrejtése
+reminders.showCompleted	Készek mutatása
+reminders.createList	Lista létrehozása
+reminders.sectionName	Szakasz neve
+reminders.newSectionName	Új szakasz neve
+reminders.noCompleted	Nincs kész emlékeztető
+reminders.noReminders	Nincs emlékeztető
+reminders.showInfo	Infó mutatása
+reminders.flag	Megjelölés
+reminders.unflag	Megjelölés eltávolítása
+reminders.markCompleted	Megjelölés készként
+reminders.markNotCompleted	Megjelölés nem készként
+reminders.indent	Behúzás
+reminders.outdent	Kihúzás
+reminders.moveToList	Áthelyezés listába
+reminders.moveToSection	Áthelyezés szakaszba
+reminders.none	Nincs
+reminders.delete	Törlés
+reminders.listDetails	Lista részletei
+reminders.renameList	Lista átnevezése
+reminders.deleteList	Lista törlése
+reminders.deleteTitle	Törlöd: „{title}”?
+reminders.notes	Jegyzetek
+reminders.addNote	Jegyzet hozzáadása
+reminders.subtasks	Alfeladatok
+reminders.priorityLabel	Prioritás
+reminders.attachments	Mellékletek
+reminders.list	Lista
+reminders.section	Szakasz
+reminders.date	Dátum
+reminders.time	Időpont
+reminders.url	URL
+reminders.addUrl	URL hozzáadása
+reminders.earlyReminder	Korai emlékeztetés
+reminders.tags	Címkék
+reminders.add	Hozzáadás
+reminders.addTag	Címke hozzáadása
+reminders.repeatLabel	Ismétlés
+reminders.frequency	Gyakoriság
+reminders.everyLabel	Minden
+reminders.fewer	Kevesebb
+reminders.endRepeat	Ismétlés vége
+reminders.onDate	Dátumon
+reminders.timeZone	Időzóna
+reminders.urgent	Sürgős
+reminders.location	Helyszín
+reminders.whenMessaging	Üzenetküldéskor
+reminders.messaging	Üzenetküldés:
+reminders.attachedPicture	Csatolt kép
+reminders.listToAddTo	Lista, amelyhez hozzáadod
+reminders.newReminderAria	Új emlékeztető
+reminders.monthsOfYear	Az év hónapjai
+reminders.myLists	Listáim
+reminders.tagsHeading	Címkék
+reminders.addList	Lista hozzáadása
+reminders.countOne	{count} emlékeztető
+reminders.countMany	{count} emlékeztető
+reminders.completedCount	{count} kész
+reminders.resultsFor	Találatok erre: „{query}”
+reminders.tileAria	{title}, {count} emlékeztető
+reminders.emptyLists	Az emlékeztetők listákban élnek. Kezdésként hozd létre az elsőt.
+reminders.partialRules	Az itt beolvasott szabályoknak megfelelő elemeket mutatja. A teljes lista az iPhone-odon van.
+reminders.addSection	Szakasz hozzáadása
+reminders.addAsTyped	Hozzáadás beírt formában
+reminders.moveOutOfSubtasks	Kivétel az alfeladatok közül
+reminders.makeSubtask	Alfeladattá alakítás
+reminders.open	Megnyitás
+reminders.deleteBodySubtask	Az alfeladata is törlődik, az összes eszközödön.
+reminders.deleteBodySubtasks	A(z) {count} alfeladata is törlődik, az összes eszközödön.
+reminders.deleteBody	Az összes eszközödről törlődik.
+reminders.renameItem	{title} átnevezése
+reminders.deleteItem	{title} törlése
+reminders.flagItem	{title} megjelölése
+reminders.unflagItem	{title} megjelölésének eltávolítása
