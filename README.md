@@ -15,7 +15,11 @@ A native SwiftUI app for **macOS 15+ on Apple Silicon**, on the same Rust engine
 - Export Everything
 - English and Hungarian (choose in Settings)
 
-There is no prebuilt download: build it yourself from source.
+### Download
+
+**[Skykeep-macOS beta 0.1.0](https://github.com/szuszupaks/Skykeep-macOS/releases/tag/v0.1.0-beta)**: unzip it and move `Skykeep.app` to `/Applications`. An unofficial beta, not a Skykeep release; it is not signed by the Skykeep project, but signed with Péter Illés's own Developer ID and notarized by Apple, so it opens without a Gatekeeper warning.
+
+Or build it yourself from source:
 
 ### Build
 
