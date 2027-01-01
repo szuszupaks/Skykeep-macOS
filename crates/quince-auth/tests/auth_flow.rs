@@ -180,6 +180,51 @@ async fn sign_in_never_replays_a_previous_challenge() {
     }
 }
 
+/// Apple refuses some accounts' first `/signin/init` with 400 and -900007, and takes one sent
+/// straight after (#666, icloud-photos-downloader#1499): sent again once, with a new key and the
+/// refusal's scnt, the sign-in goes on.
+#[tokio::test]
+async fn a_first_init_refused_with_900007_is_sent_once_more() {
+    let server = MockServer::start().await;
+    Mock::given(method("POST"))
+        .and(path("/appleauth/auth/signin/init"))
+        .respond_with(
+            ResponseTemplate::new(400)
+                .insert_header("scnt", "scnt-from-refusal")
+                .set_body_json(json!({
+                    "iteration": 0,
+                    "serviceErrors": [{ "code": "-900007", "suppressDismissal": false }],
+                })),
+        )
+        .up_to_n_times(1)
+        .with_priority(1)
+        .mount(&server)
+        .await;
+    mount_init(&server, 200).await;
+    mount_complete(&server, 409).await;
+
+    let dir = tempfile::tempdir().unwrap();
+    let mut client = client_for(&server, dir.path());
+    let outcome = client
+        .sign_in("someone@example.invalid", "hunter2")
+        .await
+        .unwrap();
+    assert_eq!(outcome, SignInOutcome::NeedsTwoFactor);
+
+    let reqs = server.received_requests().await.unwrap();
+    let inits = requests_to(&reqs, "/signin/init");
+    assert_eq!(inits.len(), 2, "sent once more, and only once");
+    assert!(inits[0].headers.get("scnt").is_none());
+    assert_eq!(
+        inits[1].headers.get("scnt").map(|v| v.to_str().unwrap()),
+        Some("scnt-from-refusal"),
+        "the second carries the refusal's scnt, as the browser's does"
+    );
+    let key =
+        |r: &Request| serde_json::from_slice::<serde_json::Value>(&r.body).unwrap()["a"].clone();
+    assert_ne!(key(inits[0]), key(inits[1]), "a new key for the second");
+}
+
 /// The other regression: only the two SRP calls may carry the idmsa Origin.
 #[tokio::test]
 async fn idmsa_origin_is_used_only_for_sign_in() {

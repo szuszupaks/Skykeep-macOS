@@ -255,6 +255,21 @@ fn transient(status: reqwest::StatusCode) -> Option<Error> {
         .then(|| Error::Unavailable(status.as_u16()))
 }
 
+/// Apple's refusal of a first `/signin/init` that one sent again straight after gets past:
+/// 400, with service error -900007 among its errors.
+fn init_refused_once(status: StatusCode, body: &str) -> bool {
+    status == StatusCode::BAD_REQUEST
+        && serde_json::from_str::<Value>(body).is_ok_and(|v| {
+            v.get("serviceErrors")
+                .and_then(Value::as_array)
+                .is_some_and(|errors| {
+                    errors
+                        .iter()
+                        .any(|e| e.get("code").and_then(Value::as_str) == Some("-900007"))
+                })
+        })
+}
+
 /// Apple returns `{"serviceErrors":[{"code":"-21669","message":"..."}]}` on failures.
 /// Surface its own words; a bare status code explains nothing.
 fn apple_error(context: &str, status: StatusCode, body: &str) -> Error {
@@ -595,6 +610,10 @@ fn base_oauth_headers(
     put("x-apple-oauth-response-mode", "web_message");
     put("x-apple-oauth-response-type", "code");
     put("x-apple-oauth-state", client_id);
+    // Since 11 Dec 2026 idmsa answers /signin/init with a bare 503 unless the frame id is
+    // sent, and names the same value as the state, as icloud.com's sign-in frame does
+    // (icloud-photos-downloader#1557, Skykeep #627 #628 #630).
+    put("x-apple-frame-id", client_id);
     put("x-apple-widget-key", WIDGET_KEY);
     if let Some(v) = scnt {
         put("scnt", v);
@@ -1361,27 +1380,39 @@ impl Client {
         // A new web session: its encrypted services' keys are its own to ask for.
         self.data_access_forget();
 
-        let client = srp::Client::new(apple_id);
-
         // --- /signin/init: send A, receive salt, B, protocol, iteration count ---
-        let headers = self.srp_init_headers();
-        let r = self
-            .http
-            .post(format!("{}/signin/init", self.endpoints.auth))
-            .headers(headers)
-            .body(
-                json!({
-                    "a": B64.encode(client.a_public_bytes()),
-                    "accountName": apple_id,
-                    "protocols": ["s2k", "s2k_fo"],
-                })
-                .to_string(),
-            )
-            .send()
-            .await?;
-        self.capture(&r);
-        let status = r.status();
-        let text = r.text().await.unwrap_or_default();
+        // For some accounts Apple refuses the first one with 400 and service error -900007, and
+        // takes one sent straight after with a new key and the scnt from the refusal, as
+        // icloud.com's own sign-in does (icloud-photos-downloader#1499, Skykeep #666).
+        let mut client = srp::Client::new(apple_id);
+        let mut headers = self.srp_init_headers();
+        let mut again = true;
+        let (status, text) = loop {
+            let r = self
+                .http
+                .post(format!("{}/signin/init", self.endpoints.auth))
+                .headers(headers)
+                .body(
+                    json!({
+                        "a": B64.encode(client.a_public_bytes()),
+                        "accountName": apple_id,
+                        "protocols": ["s2k", "s2k_fo"],
+                    })
+                    .to_string(),
+                )
+                .send()
+                .await?;
+            self.capture(&r);
+            let status = r.status();
+            let text = r.text().await.unwrap_or_default();
+            if again && init_refused_once(status, &text) {
+                again = false;
+                client = srp::Client::new(apple_id);
+                headers = self.srp_headers();
+                continue;
+            }
+            break (status, text);
+        };
         if status == StatusCode::UNAUTHORIZED || status == StatusCode::FORBIDDEN {
             return Err(refused_password("starting sign-in", status, &text));
         }
@@ -2684,6 +2715,12 @@ mod tests {
             "/signin/init must not send a session id"
         );
         assert_eq!(init.get("origin").unwrap(), ROOT_T);
+        // Without it Apple refuses every sign-in with 503 (11 Dec 2026, #630).
+        assert_eq!(
+            init.get("x-apple-frame-id"),
+            init.get("x-apple-oauth-state"),
+            "/signin/init must name the frame id"
+        );
     }
 
     /// The first retry should be nearly free; repeated failures must back off hard, because
